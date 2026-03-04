@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { Hero } from './components/Hero';
 import { IngredientSelector } from './components/IngredientSelector';
 import { PreferenceSelector } from './components/PreferenceSelector';
@@ -572,6 +573,7 @@ const App = () => {
              <span className="font-black text-[11px] uppercase tracking-widest">{toast.message}</span>
           </div>
         )}
+        <Analytics />
       </div>
     </div>
   );
